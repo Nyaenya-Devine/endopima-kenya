@@ -14,3 +14,6 @@ Thumbs.db
 # Arena tooling metadata
 .arena-audit.json
 .arena-changes.json
+
+# Dependencies — never commit
+node_modules/

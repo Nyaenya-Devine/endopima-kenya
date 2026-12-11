@@ -1,6 +1,6 @@
 Contact: mailto:devinenyaenya@gmail.com
-Expires: 2026-12-31T23:59:59.000Z
+Expires: 2027-12-31T23:59:59.000Z
 Acknowledgments: https://github.com/Nyaenya-Devine/endopima-kenya/security/advisories
 Preferred-Languages: en
-Canonical: https://nyaenya-devine.github.io/endopima-kenya//.well-known/security.txt
+Canonical: https://nyaenya-devine.github.io/endopima-kenya/.well-known/security.txt
 Policy: https://github.com/Nyaenya-Devine/endopima-kenya/blob/main/SECURITY.md
